@@ -1,4 +1,27 @@
-# GitHub Repository Bootstrap
+# QualityReleaseForge
+
+**Status: candidate — product readiness is deferred.**
+
+QualityReleaseForge is a proposed software test-intelligence capability for selecting change-aware test scenarios, supplying relevant test-data context, explaining failures, and learning regression patterns inside existing CI/CD workflows. The intended output is actionable, traceable release-quality evidence—not a replacement for the team's existing CI platform or test ownership.
+
+The repository is a prepared engineering foundation only. It does not currently implement change-aware test selection, test-data intelligence, failure diagnosis, regression learning, or release decisions. No production integrations, customer workflows, validated datasets, acceptance fixtures, or benchmark evidence are connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and explicit maintenance commitment.
+- Direct evidence for a distinct buyer/user and a validated software QA/release workflow.
+- An approved domain model and explicit non-overlap analysis against existing QA, CI/CD, and AI-evaluation capabilities.
+- Evidence that a package, extension, or contribution to an existing product is insufficient and a separate lifecycle is justified.
+- Data ownership/rights, sensitivity classification, privacy, tenant isolation, retention/deletion, authorization, audit, and security boundaries.
+- Representative source-grounded fixtures, measurable expected outputs, failure cases, reproducibility, and security tests.
+- An approved distribution, compatibility, and support model.
+
+**Naming status:** QualityReleaseForge is provisional and not legally or commercially cleared. The planning record recommends further naming research; do not treat this name as approved or publish a package under it.
+
+Do not use this repository to make automated release approvals or claims about software quality. No release-quality product behavior is implemented or verified.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
